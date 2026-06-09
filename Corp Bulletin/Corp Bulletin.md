@@ -33,7 +33,7 @@ For Industry, refer to the following table to see where to build what:
 
 #### Acquiring Ships and Items
 ##### Free Ships!
-If you can't afford a PvP ship (either doctrine or otherwise), you can ask for a handout frigate from TWATs in the **#newkits** channel on Discord. You can get either a **Tackle Merlin**, a **Tackle Slasher**, an **EWAR Vigil**, or an **EWAR Maulus**. The ships are free to replace, should you lose one, just ask for another one.
+If you can't afford a PvP ship (either doctrine or otherwise), you can ask for a handout frigate from TWATs in the **#newkits** channel on Discord. You can get either a **Tackle Merlin**, a **Tackle Slasher**, an **EWAR Maulus**, or an **EWAR Vigil**. The ships are free to replace, should you lose one, just ask for another one.
 
 ##### Alliance Contracts
 You can find most of our doctrine ships we use in Stratops on Alliance Contract. To find those contracts, go to your *Neocom* -> *Finance* -> *Contracts*. Switch to the *Contract Search* tab. In the *Item Type* field, write whatever ship your looking for or leave it blank to see all contracts. Set *Location* to *Current Station*. Then, further below, set *Availability* to *My Alliance*. Finally, click *Search* to get a list of the available Alliance Contracts.
