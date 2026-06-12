@@ -26,11 +26,11 @@ ___ Link in Fleet Chat ___
 <u>Ask questions, this is encouraged!</u>
 - In fleet:
   - Use fleet chat
-  - Newbro channel on Mumble
+  - Newkits channel on Mumble
     - Whisper Key!
   - Don't talk over other people
 - Any other time:
-  - #newbros channel on Discord
+  - #newkits channel on Discord
 
 
 
