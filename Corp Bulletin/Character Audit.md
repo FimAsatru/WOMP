@@ -8,7 +8,7 @@
    <img width="748" height="576" alt="image" src="https://github.com/user-attachments/assets/cd5cfb69-5cf3-4935-9c07-514b5e17f8d1" />
 5. On the next page, select the character you want to add to Auth. There will be a green-ish border around the portrait once selected. Then click **Authorize**.  
    <img width="753" height="560" alt="image" src="https://github.com/user-attachments/assets/126f1d1c-92e2-4fd8-bb93-17247677adf2" />
-6. After that, the website will show you which character you have selected as well as all the ESI-endpoints Auth is requesting access to. If you like, you can go through the ESIs and see what data is being requested. When you're ready to continue, scroll down to the bottom of the list and click **Authorize**
+6. After that, the website will show you which character you have selected as well as all the ESI-endpoints Auth is requesting access to. If you like, you can go through the ESIs and see what data is being requested. When you're ready to continue, scroll down to the bottom of the list and click **Authorize**.
 7. You will now be returned to Auth and see a green banner at the top of the page, letting you know that you successfully told Auth to add the character.  
    <img width="565" height="79" alt="image" src="https://github.com/user-attachments/assets/078ecf9b-ac07-42f0-a6e5-8b67573315d5" />
 8. The process of adding ESIs to a third party site like Auth is not quite instantaneous, so you might still see a red notice that one of your characters needs attention.  
