@@ -1,10 +1,10 @@
 # How To Add A Character On Auth
-1. On Auth, click on **Character Audit**
-2. In the top right, click on **Add Character**  
+1. On Auth, click on **Character Audit**.
+2. In the top right, click on **Add Character**.  
    <img width="401" height="104" alt="image" src="https://github.com/user-attachments/assets/50cbccc8-1b41-4daf-8265-b923571b0e19" />
 3. You will be forwarded to the Eve Online Login Page. This page is **not** affiliated with WOMP but with Fenris Creations, developer of Eve Online. Enter your account information and click **Sign In**.  
    <img width="766" height="688" alt="image" src="https://github.com/user-attachments/assets/834c77cc-1b45-4d11-b882-b31051c29f40" />
-4. Once you clicked **Sign In**, you will hopefully see the window where you enter the code from your **Two-Factor Authentication**. If not, abort this process and go to <a target="_blank" href="https://support.eveonline.com/hc/en-us/articles/203465601-Authenticator">the Eve Online Community Site</a> and follow the process there to make your account more secure! Afterwards, return to this guide and start from the top! When your Two-Factor Authentication is set up, enter the code and click **Continue**  
+4. Once you clicked **Sign In**, you will hopefully see the window where you enter the code from your **Two-Factor Authentication**. If not, abort this process and go to <a target="_blank" href="https://support.eveonline.com/hc/en-us/articles/203465601-Authenticator">the Eve Online Community Site</a> and follow the process there to make your account more secure! Afterwards, return to this guide and start from the top! When your Two-Factor Authentication is set up, enter the code and click **Continue**.  
    <img width="748" height="576" alt="image" src="https://github.com/user-attachments/assets/cd5cfb69-5cf3-4935-9c07-514b5e17f8d1" />
 5. On the next page, select the character you want to add to Auth. There will be a green-ish border around the portrait once selected. Then click **Authorize**.  
    <img width="753" height="560" alt="image" src="https://github.com/user-attachments/assets/126f1d1c-92e2-4fd8-bb93-17247677adf2" />
