@@ -15,12 +15,12 @@
    <img width="132" height="87" alt="image" src="https://github.com/user-attachments/assets/21a514bc-4024-4a50-bd49-b96bdcfbc934" />
 
 # Check Character Status
-1. Whenever there is an issue with one of your characters, Auth will show you a number next to the **Character Audit** link. Go there to resolve the issue.
+1. Whenever there is an issue with one of your characters, Auth will show you a number next to the **Character Audit** link. Go there to resolve the issue.  
    <img width="322" height="67" alt="image" src="https://github.com/user-attachments/assets/c9a09675-b81c-42af-b1b8-ca62d10a3d49" />
-2. In Character Audit, at the top, click on **Characters**, then click on **Status**.
+2. In Character Audit, at the top, click on **Characters**, then click on **Status**.  
    <img width="327" height="211" alt="image" src="https://github.com/user-attachments/assets/3ef240ca-b0cf-419f-a06a-364c53c87f55" />
-3. In the Character Status page, if you have a lot of characters, it can be easier to go to the top right and click on **Only Show Issues**.
+3. In the Character Status page, if you have a lot of characters, it can be easier to go to the top right and click on **Only Show Issues**.  
    <img width="183" height="49" alt="image" src="https://github.com/user-attachments/assets/b361cdb6-96ee-4cda-ad11-be1de795010f" />
-4. Characters with issues will have a red border around them.
+4. Characters with issues will have a red border around them.  
    <img width="463" height="560" alt="image" src="https://github.com/user-attachments/assets/196c88b6-227f-4c1e-8c09-8f7f1a760fc9" />  
 5. Now that you know which character has issues, you can re-add their ESIs by following the steps above in the **How To Add A Character On Auth** section. 
